@@ -22,4 +22,4 @@ Sistema online para gestão de costura, com foco em:
 A definir
 
 ##  Status
-Em desenvolvimento 
+Em pausa.
